@@ -3109,6 +3109,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "cards": [
+        {
+          "camis": "50055077",
+          "name": "PUBLIQUE ESPRESSO",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 9,
+          "inspectionDate": "2026-01-21T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50018224",
+          "name": "MITI MITI MODERN MEXICAN",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Mexican",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-10-20T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50126720",
+          "name": "OOODLES NOODLE HOUSE",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Asian/Asian Fusion",
+          "grade": "A",
+          "score": 3,
+          "inspectionDate": "2026-11-14T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50001430",
+          "name": "FOO-HING KITCHEN",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-11-12T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40366928",
+          "name": "RICHMOND COUNTY COUNTRY CLUB",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-03-11T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
