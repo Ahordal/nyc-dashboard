@@ -3229,6 +3229,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "cards": [
+        {
+          "camis": "50033094",
+          "name": "SOFITEL NEW YORK",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-10-07T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50013900",
+          "name": "SUN HING",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-07-27T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50130296",
+          "name": "NEW DE XING",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-01-15T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50095461",
+          "name": "ANTOJITOS LA GARNACHA",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Spanish",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-01-07T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50053392",
+          "name": "DOMENICO PIZZERIA",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Pizza",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-04-21T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }

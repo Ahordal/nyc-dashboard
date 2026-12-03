@@ -8366,5 +8366,22 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "50195435",
+    "dba": "HONEY BAKERY NYC INC",
+    "address": "66-26 METROPOLITAN AVE, Queens 11379",
+    "dohmhLat": 40.712369821216,
+    "dohmhLon": -73.892143153144,
+    "resolvedLat": 40.711547,
+    "resolvedLon": -73.891504,
+    "distanceMeters": 106.17529904429232,
+    "matchType": "house+street",
+    "resolvedVia": "no-hyphen",
+    "score": 128.93824700955707,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
   }
 ]
