@@ -8383,5 +8383,22 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "50195478",
+    "dba": "EL NUEVO PAUTENITO BAR REST CORP",
+    "address": "37-82 103RD ST, Queens 11368",
+    "dohmhLat": 40.752729380263,
+    "dohmhLon": -73.864184665595,
+    "resolvedLat": 40.751176,
+    "resolvedLon": -73.863482,
+    "distanceMeters": 182.58778154748768,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 128.17412218452512,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
   }
 ]

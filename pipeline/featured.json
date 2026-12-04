@@ -3289,6 +3289,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "cards": [
+        {
+          "camis": "50099544",
+          "name": "PASTA EATER",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 5,
+          "inspectionDate": "2026-09-28T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50106962",
+          "name": "PICK N PAY",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Caribbean",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-08-05T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50047406",
+          "name": "SWEET OCCASIONS",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Bakery Products/Desserts",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-04-07T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41127492",
+          "name": "COFFEE & DONUTS",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 2,
+          "inspectionDate": "2025-12-22T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40859175",
+          "name": "PRIVE",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Greek",
+          "grade": "A",
+          "score": 2,
+          "inspectionDate": "2026-05-19T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
