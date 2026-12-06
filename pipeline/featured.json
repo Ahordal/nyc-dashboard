@@ -3409,6 +3409,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "cards": [
+        {
+          "camis": "50140390",
+          "name": "PATIALA GRILL",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Indian",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-07-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50136149",
+          "name": "WONDERFUL II ASIAN RESTAURANT",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-08-12T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50103653",
+          "name": "BEANSTALK CAFE",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Sandwiches/Salads/Mixed Buffet",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-10-02T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41158998",
+          "name": "NEW YANKEE SK PIZZA",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Pizza",
+          "grade": "A",
+          "score": 9,
+          "inspectionDate": "2026-10-02T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50074561",
+          "name": "AVOCADO SUSHI II",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Asian/Asian Fusion",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-05-13T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
