@@ -3469,6 +3469,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "cards": [
+        {
+          "camis": "50133246",
+          "name": "MUNA",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Indian",
+          "grade": "A",
+          "score": 5,
+          "inspectionDate": "2026-07-30T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41472755",
+          "name": "WOODHUL WINE BAR",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-08-20T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50161180",
+          "name": "BRIARWOOD BAGEL CAFE",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Bagels/Pretzels",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-07-29T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50134080",
+          "name": "RED BEAR LOUNGE",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-04-15T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50154613",
+          "name": "TOYAMA CUISINE",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Japanese",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-03-26T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
