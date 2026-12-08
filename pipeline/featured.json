@@ -3529,6 +3529,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "cards": [
+        {
+          "camis": "50084227",
+          "name": "NY JUMBO BAGELS",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Sandwiches",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-01-22T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50136595",
+          "name": "MAGUEY",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Mexican",
+          "grade": "A",
+          "score": 9,
+          "inspectionDate": "2026-02-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50003157",
+          "name": "NEW YORK SPA & SAUNA CAFE",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Korean",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2025-12-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50173990",
+          "name": "GUERRERO'S JUICE BAR",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-11-25T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40368291",
+          "name": "COLONNADE DINER",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-03-07T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }

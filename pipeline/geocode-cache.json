@@ -5100,6 +5100,33 @@
     "addressHash": "40376077|20002|northern boulevard|queens|11361",
     "resolverVersion": 1
   },
+  "40376141": {
+    "camis": "40376141",
+    "dohmh": {
+      "building": "1215",
+      "street": "EAST GUN HILL ROAD",
+      "boro": "Bronx",
+      "zip": "10469",
+      "lat": 40.872797084094,
+      "lon": -73.852038642705
+    },
+    "resolved": {
+      "lat": 40.872955,
+      "lon": -73.852017,
+      "neighbourhood": "Baychester"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 17.65348961612576,
+    "reason": null,
+    "error": null,
+    "score": 129.82346510383874,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:33.939Z",
+    "addressHash": "40376141|1215|east gun hill road|bronx|10469",
+    "resolverVersion": 1
+  },
   "40376142": {
     "camis": "40376142",
     "dohmh": {
@@ -138770,8 +138797,8 @@
   "50001014": {
     "camis": "50001014",
     "dohmh": {
-      "building": "2125-27",
-      "street": "WILLIAMSBRIDGE RD",
+      "building": "2125",
+      "street": "WILLIAMSBRIDGE ROAD",
       "boro": "Bronx",
       "zip": "10461",
       "lat": 40.855907781955,
@@ -138786,8 +138813,8 @@
     "error": null,
     "score": null,
     "reasons": null,
-    "resolvedAt": "2026-12-05T16:49:36.424Z",
-    "addressHash": "50001014|212527|williamsbridge road|bronx|10461",
+    "resolvedAt": "2026-12-08T20:02:35.296Z",
+    "addressHash": "50001014|2125|williamsbridge road|bronx|10461",
     "resolverVersion": 1
   },
   "50001015": {
@@ -423658,24 +423685,23 @@
     "camis": "50130520",
     "dohmh": {
       "building": "5100",
-      "street": "KINGS PLAZA",
+      "street": "KINGS PLZ",
       "boro": "Brooklyn",
       "zip": "11234",
       "lat": 40.609928854538,
       "lon": -73.922281617072
     },
-    "resolved": {
-      "lat": 40.609937,
-      "lon": -73.921947,
-      "neighbourhood": "Mill Basin"
-    },
-    "status": "verified",
-    "matchType": "house+street",
-    "resolvedVia": "hyphenated",
-    "distanceFromDohmh": 28.261074189248518,
-    "reason": null,
-    "resolvedAt": "2026-08-18T09:13:12.822Z",
-    "addressHash": "50130520|5100|kings plaza|brooklyn|11234",
+    "resolved": null,
+    "status": "unverified",
+    "matchType": null,
+    "resolvedVia": null,
+    "distanceFromDohmh": null,
+    "reason": "no_acceptable_match",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-08T20:02:36.634Z",
+    "addressHash": "50130520|5100|kings plz|brooklyn|11234",
     "resolverVersion": 1
   },
   "50130521": {
@@ -758316,24 +758342,28 @@
   "50194391": {
     "camis": "50194391",
     "dohmh": {
-      "building": "N/A",
-      "street": "N/A",
-      "boro": "0",
-      "zip": "",
-      "lat": null,
-      "lon": null
+      "building": "42",
+      "street": "WEST   42 STREET",
+      "boro": "Manhattan",
+      "zip": "10036",
+      "lat": 40.754068239421,
+      "lon": -73.982321170752
     },
-    "resolved": null,
-    "status": "unverified",
-    "matchType": null,
-    "resolvedVia": null,
-    "distanceFromDohmh": null,
-    "reason": "no_acceptable_match",
+    "resolved": {
+      "lat": 40.7543069,
+      "lon": -73.9828485,
+      "neighbourhood": "Midtown West"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 51.741853137911306,
+    "reason": null,
     "error": null,
-    "score": null,
-    "reasons": null,
-    "resolvedAt": "2026-11-05T16:05:40.431Z",
-    "addressHash": "50194391||n/a|0|",
+    "score": 129.48258146862088,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:37.963Z",
+    "addressHash": "50194391|42|west 42 street|manhattan|10036",
     "resolverVersion": 1
   },
   "50194393": {
@@ -769133,6 +769163,407 @@
     "reasons": [],
     "resolvedAt": "2026-12-05T16:51:03.837Z",
     "addressHash": "50195522|10802|northern boulevard|queens|11368",
+    "resolverVersion": 1
+  },
+  "50195527": {
+    "camis": "50195527",
+    "dohmh": {
+      "building": "1275",
+      "street": "WOODROW ROAD",
+      "boro": "Staten Island",
+      "zip": "10309",
+      "lat": 40.541735333916,
+      "lon": -74.207137626631
+    },
+    "resolved": null,
+    "status": "unverified",
+    "matchType": null,
+    "resolvedVia": null,
+    "distanceFromDohmh": null,
+    "reason": "no_acceptable_match",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-08T20:02:39.215Z",
+    "addressHash": "50195527|1275|woodrow road|staten island|10309",
+    "resolverVersion": 1
+  },
+  "50195528": {
+    "camis": "50195528",
+    "dohmh": {
+      "building": "1946",
+      "street": "BRUCKNER BLVD",
+      "boro": "Bronx",
+      "zip": "10473",
+      "lat": 40.825732921027,
+      "lon": -73.858452529675
+    },
+    "resolved": {
+      "lat": 40.8257631,
+      "lon": -73.8583224,
+      "neighbourhood": "Throgs Neck"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 11.451983443803073,
+    "reason": null,
+    "error": null,
+    "score": 129.88548016556197,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:40.533Z",
+    "addressHash": "50195528|1946|bruckner boulevard|bronx|10473",
+    "resolverVersion": 1
+  },
+  "50195529": {
+    "camis": "50195529",
+    "dohmh": {
+      "building": "136",
+      "street": "WEST    3 STREET",
+      "boro": "Manhattan",
+      "zip": "10012",
+      "lat": 40.730829692101,
+      "lon": -74.0009669799
+    },
+    "resolved": {
+      "lat": 40.730779,
+      "lon": -74.00103,
+      "neighbourhood": "Greenwich Village"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 7.744059262129885,
+    "reason": null,
+    "error": null,
+    "score": 129.9225594073787,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:41.855Z",
+    "addressHash": "50195529|136|west 3 street|manhattan|10012",
+    "resolverVersion": 1
+  },
+  "50195530": {
+    "camis": "50195530",
+    "dohmh": {
+      "building": "337",
+      "street": "UTICA AVENUE",
+      "boro": "Brooklyn",
+      "zip": "11213",
+      "lat": 40.666493631932,
+      "lon": -73.931331594257
+    },
+    "resolved": {
+      "lat": 40.666488,
+      "lon": -73.931194,
+      "neighbourhood": "Crown Heights"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 11.622008602661001,
+    "reason": null,
+    "error": null,
+    "score": 129.8837799139734,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:43.206Z",
+    "addressHash": "50195530|337|utica avenue|brooklyn|11213",
+    "resolverVersion": 1
+  },
+  "50195531": {
+    "camis": "50195531",
+    "dohmh": {
+      "building": "283",
+      "street": "SOUTH    5 STREET",
+      "boro": "Brooklyn",
+      "zip": "11211",
+      "lat": 40.709151951025,
+      "lon": -73.95769040396
+    },
+    "resolved": {
+      "lat": 40.709222,
+      "lon": -73.957551,
+      "neighbourhood": "Williamsburg"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 14.097440293353069,
+    "reason": null,
+    "error": null,
+    "score": 129.85902559706648,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:45.281Z",
+    "addressHash": "50195531|283|south 5 street|brooklyn|11211",
+    "resolverVersion": 1
+  },
+  "50195532": {
+    "camis": "50195532",
+    "dohmh": {
+      "building": "6001",
+      "street": "11 AVENUE",
+      "boro": "Brooklyn",
+      "zip": "11219",
+      "lat": 40.631402935258,
+      "lon": -74.003033505139
+    },
+    "resolved": {
+      "lat": 40.631503,
+      "lon": -74.002951,
+      "neighbourhood": "Dyker Heights"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 13.12547816691108,
+    "reason": null,
+    "error": null,
+    "score": 129.8687452183309,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:46.544Z",
+    "addressHash": "50195532|6001|11 avenue|brooklyn|11219",
+    "resolverVersion": 1
+  },
+  "50195534": {
+    "camis": "50195534",
+    "dohmh": {
+      "building": "9522",
+      "street": "4 AVENUE",
+      "boro": "Brooklyn",
+      "zip": "11209",
+      "lat": 40.615607962395,
+      "lon": -74.031275141471
+    },
+    "resolved": {
+      "lat": 40.615539,
+      "lon": -74.031566,
+      "neighbourhood": "Fort Hamilton"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 25.72033336887338,
+    "reason": null,
+    "error": null,
+    "score": 129.74279666631128,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:47.844Z",
+    "addressHash": "50195534|9522|4 avenue|brooklyn|11209",
+    "resolverVersion": 1
+  },
+  "50195535": {
+    "camis": "50195535",
+    "dohmh": {
+      "building": "352",
+      "street": "UTICA AVENUE",
+      "boro": "Brooklyn",
+      "zip": "11213",
+      "lat": 40.665944721906,
+      "lon": -73.931407858373
+    },
+    "resolved": {
+      "lat": 40.665957,
+      "lon": -73.931586,
+      "neighbourhood": "Crown Heights"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 15.0870358475703,
+    "reason": null,
+    "error": null,
+    "score": 129.84912964152429,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:49.177Z",
+    "addressHash": "50195535|352|utica avenue|brooklyn|11213",
+    "resolverVersion": 1
+  },
+  "50195536": {
+    "camis": "50195536",
+    "dohmh": {
+      "building": "771",
+      "street": "SARATOGA AVENUE",
+      "boro": "Brooklyn",
+      "zip": "11212",
+      "lat": 40.661948723245,
+      "lon": -73.915563457522
+    },
+    "resolved": {
+      "lat": 40.66189,
+      "lon": -73.915387,
+      "neighbourhood": "Brownsville"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 16.25332417828618,
+    "reason": null,
+    "error": null,
+    "score": 129.83746675821715,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:50.487Z",
+    "addressHash": "50195536|771|saratoga avenue|brooklyn|11212",
+    "resolverVersion": 1
+  },
+  "50195541": {
+    "camis": "50195541",
+    "dohmh": {
+      "building": "37-11",
+      "street": "MAIN STREET",
+      "boro": "Queens",
+      "zip": "11354",
+      "lat": 40.761320327799,
+      "lon": -73.830996650422
+    },
+    "resolved": {
+      "lat": 40.761242,
+      "lon": -73.83079,
+      "neighbourhood": "Flushing"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 19.462346817598856,
+    "reason": null,
+    "error": null,
+    "score": 129.805376531824,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:53.267Z",
+    "addressHash": "50195541|3711|main street|queens|11354",
+    "resolverVersion": 1
+  },
+  "50195542": {
+    "camis": "50195542",
+    "dohmh": {
+      "building": "1195",
+      "street": "HALSEY STREET",
+      "boro": "Brooklyn",
+      "zip": "11207",
+      "lat": 40.691137873979,
+      "lon": -73.909915446832
+    },
+    "resolved": {
+      "lat": 40.691362,
+      "lon": -73.90984,
+      "neighbourhood": "Bushwick"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 25.72067233191494,
+    "reason": null,
+    "error": null,
+    "score": 129.74279327668086,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:54.587Z",
+    "addressHash": "50195542|1195|halsey street|brooklyn|11207",
+    "resolverVersion": 1
+  },
+  "50195543": {
+    "camis": "50195543",
+    "dohmh": {
+      "building": "434",
+      "street": "PORT RICHMOND AVE",
+      "boro": "Staten Island",
+      "zip": "10302",
+      "lat": 40.631525164915,
+      "lon": -74.138442713993
+    },
+    "resolved": {
+      "lat": 40.631599,
+      "lon": -74.138519,
+      "neighbourhood": "Port Richmond"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 10.433013918141448,
+    "reason": null,
+    "error": null,
+    "score": 129.8956698608186,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:55.888Z",
+    "addressHash": "50195543|434|port richmond avenue|staten island|10302",
+    "resolverVersion": 1
+  },
+  "50195545": {
+    "camis": "50195545",
+    "dohmh": {
+      "building": "233",
+      "street": "S 3RD ST",
+      "boro": "Brooklyn",
+      "zip": "11211",
+      "lat": 40.710971953735,
+      "lon": -73.958291622517
+    },
+    "resolved": {
+      "lat": 40.711018,
+      "lon": -73.958141,
+      "neighbourhood": "Williamsburg"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 13.689079957907419,
+    "reason": null,
+    "error": null,
+    "score": 129.86310920042092,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:57.322Z",
+    "addressHash": "50195545|233|south 3 street|brooklyn|11211",
+    "resolverVersion": 1
+  },
+  "50195547": {
+    "camis": "50195547",
+    "dohmh": {
+      "building": "158",
+      "street": "W 72ND ST",
+      "boro": "Manhattan",
+      "zip": "10023",
+      "lat": 40.778153202493,
+      "lon": -73.980588833228
+    },
+    "resolved": {
+      "lat": 40.778115,
+      "lon": -73.980922,
+      "neighbourhood": "Upper West Side"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 28.37301464087877,
+    "reason": null,
+    "error": null,
+    "score": 129.7162698535912,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:02:58.657Z",
+    "addressHash": "50195547|158|west 72 street|manhattan|10023",
+    "resolverVersion": 1
+  },
+  "50195548": {
+    "camis": "50195548",
+    "dohmh": {
+      "building": "1427",
+      "street": "YORK AVE",
+      "boro": "Manhattan",
+      "zip": "10021",
+      "lat": 40.769260032379,
+      "lon": -73.951994848277
+    },
+    "resolved": {
+      "lat": 40.769303,
+      "lon": -73.952182,
+      "neighbourhood": "Upper East Side"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 16.46886995822268,
+    "reason": null,
+    "error": null,
+    "score": 129.83531130041777,
+    "reasons": [],
+    "resolvedAt": "2026-12-08T20:03:00.739Z",
+    "addressHash": "50195548|1427|york avenue|manhattan|10021",
     "resolverVersion": 1
   },
   "K79": {
