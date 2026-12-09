@@ -3589,6 +3589,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "cards": [
+        {
+          "camis": "41420313",
+          "name": "ST REGIS NEW YORK - 20TH FLOOR ROOF BALLROOM",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-01-28T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50158724",
+          "name": "SONBUL",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Korean",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-08-20T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50049096",
+          "name": "TAJ MAHAL LOUNGE",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Middle Eastern",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-06-24T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50086343",
+          "name": "THE BOOGIE DOWN GRIND CAFE",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 7,
+          "inspectionDate": "2026-01-13T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50135939",
+          "name": "SAPORI RISTORANTE",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-03-28T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }

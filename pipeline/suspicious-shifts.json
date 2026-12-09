@@ -8603,5 +8603,22 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "50195581",
+    "dba": "ZAAB DEE",
+    "address": "135-05 40TH RD, Queens 11354",
+    "dohmhLat": 40.758859744427,
+    "dohmhLon": -73.830132988411,
+    "resolvedLat": 40.758512,
+    "resolvedLon": -73.831346,
+    "distanceMeters": 109.2400204465987,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 128.90759979553403,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
   }
 ]
