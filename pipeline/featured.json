@@ -3649,6 +3649,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "cards": [
+        {
+          "camis": "50002380",
+          "name": "KURANT",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-06-04T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50076665",
+          "name": "PETEE'S CAFE",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-06-30T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50145057",
+          "name": "XIAO LUO LUO",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-03-10T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50116515",
+          "name": "EL AGUACATE BAR RESTAURANT",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Mexican",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-02-05T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50076301",
+          "name": "FIORE DI MARE",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-06-29T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }

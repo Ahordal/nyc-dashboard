@@ -1975,7 +1975,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044513",
@@ -2006,7 +2013,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044520",
@@ -2018,7 +2032,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044533",
@@ -2030,7 +2051,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044537",
@@ -2042,7 +2070,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044585",
@@ -2092,7 +2127,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044590",
@@ -2104,7 +2146,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044592",
@@ -2116,7 +2165,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044593",
@@ -2216,7 +2272,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044617",
@@ -2228,7 +2291,14 @@
     "resolvedLon": -73.993099,
     "distanceMeters": 105.19444065342931,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 118.94805559346571,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50044619",
