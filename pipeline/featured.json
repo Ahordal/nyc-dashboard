@@ -3709,6 +3709,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "cards": [
+        {
+          "camis": "50085690",
+          "name": "TOWNPLACE SUITES BREAKFAST",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-11-12T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50137314",
+          "name": "GREEN POKE & SUSHI TOWN",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Hawaiian",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-08-12T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50073592",
+          "name": "MUNDO FELIZ (HERBALIFE)",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Juice, Smoothies, Fruit Salads",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2025-12-26T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50107470",
+          "name": "RED FLOWER",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-09-23T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50014885",
+          "name": "CAMPANIA COAL FIRED PIZZA",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-10-17T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }

@@ -8690,5 +8690,165 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "40483602",
+    "dba": "NEDERLANDER THEATRE",
+    "address": "208 WEST   41 STREET, 0 10036",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.755556,
+    "resolvedLon": -73.988105,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "41647897",
+    "dba": "BAR BLONDEAU",
+    "address": "80 WYTHE AVENUE, 0 11249",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.721882,
+    "resolvedLon": -73.958073,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "41647899",
+    "dba": "LE CROCODILE",
+    "address": "80 WYTHE AVENUE, 0 11249",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.721945,
+    "resolvedLon": -73.958022,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "41722445",
+    "dba": "MIDNIGHTS",
+    "address": "149 NORTH    6 STREET, 0 11249",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.71747,
+    "resolvedLon": -73.95843,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "50008140",
+    "dba": "CHOP'T",
+    "address": "225 LIBERTY ST, 0 10281",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.711556,
+    "resolvedLon": -74.015328,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "50008609",
+    "dba": "MIGHTY QUINN'S BARBEQUE",
+    "address": "225 LIBERTY ST, 0 10281",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.711556,
+    "resolvedLon": -74.015328,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "50033492",
+    "dba": "TEDDY'S BAR & GRILL",
+    "address": "96 BERRY ST, 0 11249",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.71932,
+    "resolvedLon": -73.958428,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "50048138",
+    "dba": "INTERCONTINENTAL NEW YORK EMPLOYEE CAFE",
+    "address": "111 E 48TH ST, 0 10017",
+    "dohmhLat": null,
+    "dohmhLon": null,
+    "resolvedLat": 40.755508,
+    "resolvedLon": -73.973666,
+    "distanceMeters": null,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 100,
+    "reasons": [
+      "borough_unconfirmed",
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "low_confidence_match"
+    ]
   }
 ]
