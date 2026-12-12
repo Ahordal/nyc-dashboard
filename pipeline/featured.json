@@ -3769,6 +3769,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "cards": [
+        {
+          "camis": "50136477",
+          "name": "NAR",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Turkish",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-09-29T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41565921",
+          "name": "HALYARDS",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-10-28T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50000408",
+          "name": "CREOLE FUSION",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Caribbean",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-10-06T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50012131",
+          "name": "OLIVIA'S RESTAURANT & LOUNGE",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Latin American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-05-04T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40720393",
+          "name": "ANDREW'S DINER",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-04-29T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
