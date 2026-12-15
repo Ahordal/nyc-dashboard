@@ -974,7 +974,12 @@
     "resolvedLon": -74.176452,
     "distanceMeters": 246.8008499580134,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 127.53199150041986,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "41401790",
@@ -3412,7 +3417,14 @@
     "resolvedLon": -73.8803818,
     "distanceMeters": 818.2387821827406,
     "matchType": "house+street",
-    "resolvedVia": "hyphenated"
+    "resolvedVia": "hyphenated",
+    "score": 111.8176121781726,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   },
   {
     "camis": "50075871",
@@ -8849,6 +8861,23 @@
     ],
     "flagReasons": [
       "low_confidence_match"
+    ]
+  },
+  {
+    "camis": "50166246",
+    "dba": "CREPE N TEA",
+    "address": "2935 VETERANS ROAD WEST, Staten Island 10309",
+    "dohmhLat": 40.527728578958,
+    "dohmhLon": -74.231489852719,
+    "resolvedLat": 40.526738,
+    "resolvedLon": -74.231224,
+    "distanceMeters": 112.4158455416203,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 128.8758415445838,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
     ]
   }
 ]
