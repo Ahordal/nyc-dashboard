@@ -3949,6 +3949,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "cards": [
+        {
+          "camis": "41138977",
+          "name": "PERRINE",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "French",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-05-18T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40822611",
+          "name": "HOMESTRETCH BAR",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 4,
+          "inspectionDate": "2026-07-07T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41067502",
+          "name": "CARLOS PIZZERIA",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Pizza",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-07-29T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40800483",
+          "name": "STEP IN RESTAURANT & LOUNGE",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 7,
+          "inspectionDate": "2026-08-13T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50108676",
+          "name": "RALPH'S ICES",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Other",
+          "grade": "A",
+          "score": 9,
+          "inspectionDate": "2026-06-30T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
