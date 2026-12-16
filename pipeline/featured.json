@@ -4009,6 +4009,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "cards": [
+        {
+          "camis": "40560112",
+          "name": "MALECON",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Latin American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-04-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50065876",
+          "name": "EL PODER DE LA NUTRICION",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Juice, Smoothies, Fruit Salads",
+          "grade": "A",
+          "score": 2,
+          "inspectionDate": "2026-08-13T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40393051",
+          "name": "FRIEND'S TAVERN",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Latin American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-11-12T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50133412",
+          "name": "THE PIZZA PLACE & RESTAURANT",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Pizza",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-02-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50080827",
+          "name": "EL PATRON RESTAURANT & LOUNGE II",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Mexican",
+          "grade": "A",
+          "score": 5,
+          "inspectionDate": "2026-10-26T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
