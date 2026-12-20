@@ -4249,6 +4249,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "cards": [
+        {
+          "camis": "40401093",
+          "name": "FRENCH ROAST",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "French",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-04-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50101341",
+          "name": "LILY RESTAURANT",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 6,
+          "inspectionDate": "2026-11-16T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50108646",
+          "name": "HARBOR BREEZE RESTAURANT & LOUNGE",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Caribbean",
+          "grade": "A",
+          "score": 7,
+          "inspectionDate": "2026-02-26T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41470237",
+          "name": "RUINAS DE COPAN",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Spanish",
+          "grade": "A",
+          "score": 5,
+          "inspectionDate": "2026-11-30T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41540232",
+          "name": "HARVEST CAFE",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-10-29T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
