@@ -4369,6 +4369,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "cards": [
+        {
+          "camis": "50110690",
+          "name": "CAFFE VITA",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-06-22T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41085065",
+          "name": "THE LEVEE",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-06-18T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50153850",
+          "name": "EMPIRE SHOP",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Sandwiches/Salads/Mixed Buffet",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-09-15T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50163511",
+          "name": "LIGHT & SWEET",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Frozen Desserts",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-07-15T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50137294",
+          "name": "TEJANOS",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Tex-Mex",
+          "grade": "A",
+          "score": 11,
+          "inspectionDate": "2026-10-29T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
