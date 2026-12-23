@@ -8879,5 +8879,22 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "50196026",
+    "dba": "TACO BELL",
+    "address": "429 TOMPKINS AVE, Staten Island 10305",
+    "dohmhLat": 40.615048132116,
+    "dohmhLon": -74.073171623962,
+    "resolvedLat": 40.6158537,
+    "resolvedLon": -74.0719365,
+    "distanceMeters": 137.45019770493445,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 128.62549802295067,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
   }
 ]
