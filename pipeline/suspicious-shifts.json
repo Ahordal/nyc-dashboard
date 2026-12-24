@@ -8896,5 +8896,41 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "50196062",
+    "dba": "TLJJ GROUP LLC",
+    "address": "254-41 HORACE HARDING EXPY, Queens 11362",
+    "dohmhLat": 40.763872379501,
+    "dohmhLon": -73.726713344799,
+    "resolvedLat": 40.764835,
+    "resolvedLon": -73.726002,
+    "distanceMeters": 122.66343653036893,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 128.77336563469632,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
+  },
+  {
+    "camis": "50196064",
+    "dba": "COLLEGE OF MOUNT SAINT VINCENT",
+    "address": "6301 RIVERDALE AVE, Bronx 10471",
+    "dohmhLat": 40.912822326386,
+    "dohmhLon": -73.902504292365,
+    "resolvedLat": 40.9128571,
+    "resolvedLon": -73.906968,
+    "distanceMeters": 375.10864732538965,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 116.24891352674611,
+    "reasons": [
+      "borough_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
   }
 ]

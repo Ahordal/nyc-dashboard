@@ -232182,23 +232182,27 @@
     "camis": "50068985",
     "dohmh": {
       "building": "181-30",
-      "street": "UNION TPKE",
+      "street": "UNION TURNPIKE",
       "boro": "Queens",
-      "zip": "11365",
+      "zip": "11366",
       "lat": 40.727452512311,
       "lon": -73.786474066489
     },
-    "resolved": null,
-    "status": "unverified",
-    "matchType": null,
-    "resolvedVia": null,
-    "distanceFromDohmh": null,
-    "reason": "no_acceptable_match",
+    "resolved": {
+      "lat": 40.72735,
+      "lon": -73.786388,
+      "neighbourhood": "Jamaica Estates"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 13.510448201307744,
+    "reason": null,
     "error": null,
-    "score": null,
-    "reasons": null,
-    "resolvedAt": "2026-12-23T15:29:22.418Z",
-    "addressHash": "50068985|18130|union tpke|queens|11365",
+    "score": 129.86489551798692,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:17.820Z",
+    "addressHash": "50068985|18130|union turnpike|queens|11366",
     "resolverVersion": 1
   },
   "50068986": {
@@ -348185,20 +348189,27 @@
     "camis": "50111311",
     "dohmh": {
       "building": "2099",
-      "street": "FREDERICK DOUGLASS BOULEVARD",
+      "street": "FREDERICK DOUGLASS BLVD",
       "boro": "Manhattan",
-      "zip": "",
-      "lat": 0,
-      "lon": 0
+      "zip": "10026",
+      "lat": 40.802745097178,
+      "lon": -73.956597639244
     },
-    "resolved": null,
-    "status": "unverified",
-    "matchType": null,
-    "resolvedVia": null,
-    "distanceFromDohmh": null,
-    "reason": "no_acceptable_match",
-    "resolvedAt": "2026-08-17T09:35:30.929Z",
-    "addressHash": "50111311|2099|frederick douglass boulevard|manhattan|",
+    "resolved": {
+      "lat": 40.802739,
+      "lon": -73.956826,
+      "neighbourhood": "Central Harlem"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 19.23319952464227,
+    "reason": null,
+    "error": null,
+    "score": 129.80766800475357,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:19.089Z",
+    "addressHash": "50111311|2099|frederick douglass boulevard|manhattan|10026",
     "resolverVersion": 1
   },
   "50111322": {
@@ -396487,23 +396498,27 @@
     "camis": "50123749",
     "dohmh": {
       "building": "2",
-      "street": "METROTECH CTR",
+      "street": "METROTECH CENTER",
       "boro": "Brooklyn",
       "zip": "11201",
       "lat": 40.693719525273,
       "lon": -73.985694530011
     },
-    "resolved": null,
-    "status": "unverified",
-    "matchType": null,
-    "resolvedVia": null,
-    "distanceFromDohmh": null,
-    "reason": "no_acceptable_match",
+    "resolved": {
+      "lat": 40.6935927,
+      "lon": -73.9858169,
+      "neighbourhood": "Downtown Brooklyn"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 17.47321279996356,
+    "reason": null,
     "error": null,
-    "score": null,
-    "reasons": null,
-    "resolvedAt": "2026-12-23T15:29:23.539Z",
-    "addressHash": "50123749|2|metrotech ctr|brooklyn|11201",
+    "score": 129.82526787200035,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:20.249Z",
+    "addressHash": "50123749|2|metrotech center|brooklyn|11201",
     "resolverVersion": 1
   },
   "50123777": {
@@ -405826,23 +405841,29 @@
     "camis": "50126220",
     "dohmh": {
       "building": "2259",
-      "street": "ADAM CLAYTON POWELL JR BOULEVARD",
+      "street": "ADAM CLAYTON POWELL JR BLVD",
       "boro": "Manhattan",
-      "zip": "",
-      "lat": 0,
-      "lon": 0
+      "zip": "10027",
+      "lat": 40.813905616043,
+      "lon": -73.944708307853
     },
-    "resolved": null,
-    "status": "unverified",
-    "matchType": null,
-    "resolvedVia": null,
-    "distanceFromDohmh": null,
-    "reason": "no_acceptable_match",
+    "resolved": {
+      "lat": 40.813804,
+      "lon": -73.944472,
+      "neighbourhood": "Central Harlem"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 22.87263766324497,
+    "reason": null,
     "error": null,
-    "score": null,
-    "reasons": null,
-    "resolvedAt": "2026-10-22T13:25:40.095Z",
-    "addressHash": "50126220|2259|adam clayton powell jr boulevard|manhattan|",
+    "score": 119.77127362336755,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "resolvedAt": "2026-12-24T15:24:21.648Z",
+    "addressHash": "50126220|2259|adam clayton powell jr boulevard|manhattan|10027",
     "resolverVersion": 1
   },
   "50126221": {
@@ -490276,7 +490297,7 @@
     "camis": "50145733",
     "dohmh": {
       "building": "1",
-      "street": "PENN PLAZA",
+      "street": "PENN PLZ",
       "boro": "Manhattan",
       "zip": "10119",
       "lat": 40.751091318302,
@@ -490288,8 +490309,11 @@
     "resolvedVia": null,
     "distanceFromDohmh": null,
     "reason": "no_acceptable_match",
-    "resolvedAt": "2026-08-19T08:37:28.526Z",
-    "addressHash": "50145733|1|penn plaza|manhattan|10119",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-24T15:24:22.971Z",
+    "addressHash": "50145733|1|penn plz|manhattan|10119",
     "resolverVersion": 1
   },
   "50145734": {
@@ -490384,7 +490408,7 @@
     "camis": "50145765",
     "dohmh": {
       "building": "1",
-      "street": "PENN PLAZA",
+      "street": "PENN PLZ",
       "boro": "Manhattan",
       "zip": "10119",
       "lat": 40.751091318302,
@@ -490396,8 +490420,11 @@
     "resolvedVia": null,
     "distanceFromDohmh": null,
     "reason": "no_acceptable_match",
-    "resolvedAt": "2026-08-19T08:37:39.052Z",
-    "addressHash": "50145765|1|penn plaza|manhattan|10119",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-24T15:24:24.265Z",
+    "addressHash": "50145765|1|penn plz|manhattan|10119",
     "resolverVersion": 1
   },
   "50145767": {
@@ -632522,7 +632549,7 @@
   "50175364": {
     "camis": "50175364",
     "dohmh": {
-      "building": "",
+      "building": "T8-M14",
       "street": "JFK INTERNATIONAL AIRPORT",
       "boro": "Queens",
       "zip": "11430",
@@ -632538,8 +632565,8 @@
     "error": null,
     "score": null,
     "reasons": null,
-    "resolvedAt": "2026-11-28T16:38:05.651Z",
-    "addressHash": "50175364||jfk international airport|queens|11430",
+    "resolvedAt": "2026-12-24T15:24:26.670Z",
+    "addressHash": "50175364|814|jfk international airport|queens|11430",
     "resolverVersion": 1
   },
   "50175365": {
@@ -705992,23 +706019,27 @@
     "camis": "50186453",
     "dohmh": {
       "building": "271-11",
-      "street": "UNION TPKE",
+      "street": "UNION TURNPIKE",
       "boro": "Queens",
       "zip": "11040",
       "lat": 40.751867722884,
       "lon": -73.702815096973
     },
-    "resolved": null,
-    "status": "unverified",
-    "matchType": null,
-    "resolvedVia": null,
-    "distanceFromDohmh": null,
-    "reason": "no_acceptable_match",
+    "resolved": {
+      "lat": 40.752095,
+      "lon": -73.703057,
+      "neighbourhood": "Floral Park"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "no-hyphen",
+    "distanceFromDohmh": 32.46360791668736,
+    "reason": null,
     "error": null,
-    "score": null,
-    "reasons": null,
-    "resolvedAt": "2026-12-23T15:29:26.359Z",
-    "addressHash": "50186453|27111|union tpke|queens|11040",
+    "score": 129.67536392083312,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:29.032Z",
+    "addressHash": "50186453|27111|union turnpike|queens|11040",
     "resolverVersion": 1
   },
   "50186454": {
@@ -775049,6 +775080,521 @@
     "reasons": [],
     "resolvedAt": "2026-12-23T15:29:38.891Z",
     "addressHash": "50196026|429|tompkins avenue|staten island|10305",
+    "resolverVersion": 1
+  },
+  "50196047": {
+    "camis": "50196047",
+    "dohmh": {
+      "building": "54",
+      "street": "MAUJER ST",
+      "boro": "Brooklyn",
+      "zip": "11206",
+      "lat": 40.710451905213,
+      "lon": -73.948383445525
+    },
+    "resolved": {
+      "lat": 40.710374,
+      "lon": -73.948435,
+      "neighbourhood": "Williamsburg"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 9.691452059888201,
+    "reason": null,
+    "error": null,
+    "score": 129.9030854794011,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:30.430Z",
+    "addressHash": "50196047|54|maujer street|brooklyn|11206",
+    "resolverVersion": 1
+  },
+  "50196050": {
+    "camis": "50196050",
+    "dohmh": {
+      "building": "707",
+      "street": "MELROSE AVE",
+      "boro": "Bronx",
+      "zip": "10455",
+      "lat": 40.82000348914,
+      "lon": -73.915987187392
+    },
+    "resolved": {
+      "lat": 40.820009,
+      "lon": -73.91615,
+      "neighbourhood": "Melrose"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 13.71415568312793,
+    "reason": null,
+    "error": null,
+    "score": 129.86285844316873,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:31.667Z",
+    "addressHash": "50196050|707|melrose avenue|bronx|10455",
+    "resolverVersion": 1
+  },
+  "50196053": {
+    "camis": "50196053",
+    "dohmh": {
+      "building": "17",
+      "street": "OLD FULTON ST",
+      "boro": "Brooklyn",
+      "zip": "11201",
+      "lat": 40.702599580539,
+      "lon": -73.993674023321
+    },
+    "resolved": {
+      "lat": 40.702737,
+      "lon": -73.99355,
+      "neighbourhood": "DUMBO"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 18.514657249740942,
+    "reason": null,
+    "error": null,
+    "score": 129.81485342750258,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:33.055Z",
+    "addressHash": "50196053|17|old fulton street|brooklyn|11201",
+    "resolverVersion": 1
+  },
+  "50196054": {
+    "camis": "50196054",
+    "dohmh": {
+      "building": "14",
+      "street": "BUSHWICK AVE",
+      "boro": "Brooklyn",
+      "zip": "11211",
+      "lat": 40.714318918918,
+      "lon": -73.941880197468
+    },
+    "resolved": {
+      "lat": 40.714346,
+      "lon": -73.942055,
+      "neighbourhood": "Williamsburg"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 15.037396525891907,
+    "reason": null,
+    "error": null,
+    "score": 129.84962603474108,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:34.334Z",
+    "addressHash": "50196054|14|bushwick avenue|brooklyn|11211",
+    "resolverVersion": 1
+  },
+  "50196056": {
+    "camis": "50196056",
+    "dohmh": {
+      "building": "133-51",
+      "street": "ROOSEVELT AVE",
+      "boro": "Queens",
+      "zip": "11354",
+      "lat": 40.758761627036,
+      "lon": -73.832472299011
+    },
+    "resolved": {
+      "lat": 40.758882,
+      "lon": -73.832591,
+      "neighbourhood": "Flushing"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 16.706562768244233,
+    "reason": null,
+    "error": null,
+    "score": 129.83293437231757,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:36.910Z",
+    "addressHash": "50196056|13351|roosevelt avenue|queens|11354",
+    "resolverVersion": 1
+  },
+  "50196057": {
+    "camis": "50196057",
+    "dohmh": {
+      "building": "1540",
+      "street": "BROADWAY",
+      "boro": "Manhattan",
+      "zip": "10036",
+      "lat": 40.757839921656,
+      "lon": -73.985009319907
+    },
+    "resolved": {
+      "lat": 40.757846,
+      "lon": -73.98501,
+      "neighbourhood": "Midtown West"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 0.6783040846974487,
+    "reason": null,
+    "error": null,
+    "score": 129.99321695915302,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:38.178Z",
+    "addressHash": "50196057|1540|broadway|manhattan|10036",
+    "resolverVersion": 1
+  },
+  "50196059": {
+    "camis": "50196059",
+    "dohmh": {
+      "building": "664",
+      "street": "FULTON ST",
+      "boro": "Brooklyn",
+      "zip": "11217",
+      "lat": 40.686674682174,
+      "lon": -73.975365614738
+    },
+    "resolved": {
+      "lat": 40.686501,
+      "lon": -73.975252,
+      "neighbourhood": "Fort Greene"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 21.557987536571442,
+    "reason": null,
+    "error": null,
+    "score": 129.7844201246343,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:39.517Z",
+    "addressHash": "50196059|664|fulton street|brooklyn|11217",
+    "resolverVersion": 1
+  },
+  "50196060": {
+    "camis": "50196060",
+    "dohmh": {
+      "building": "420",
+      "street": "PARK AVE S",
+      "boro": "Manhattan",
+      "zip": "10016",
+      "lat": 40.743797552699,
+      "lon": -73.983738571533
+    },
+    "resolved": {
+      "lat": 40.743907,
+      "lon": -73.983895,
+      "neighbourhood": "Midtown East"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 17.93815057467081,
+    "reason": null,
+    "error": null,
+    "score": 129.8206184942533,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:40.959Z",
+    "addressHash": "50196060|420|park avenue south|manhattan|10016",
+    "resolverVersion": 1
+  },
+  "50196062": {
+    "camis": "50196062",
+    "dohmh": {
+      "building": "254-41",
+      "street": "HORACE HARDING EXPY",
+      "boro": "Queens",
+      "zip": "11362",
+      "lat": 40.763872379501,
+      "lon": -73.726713344799
+    },
+    "resolved": {
+      "lat": 40.764835,
+      "lon": -73.726002,
+      "neighbourhood": "Little Neck"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 122.66343653036893,
+    "reason": null,
+    "error": null,
+    "score": 128.77336563469632,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:43.283Z",
+    "addressHash": "50196062|25441|horace harding expressway|queens|11362",
+    "resolverVersion": 1
+  },
+  "50196064": {
+    "camis": "50196064",
+    "dohmh": {
+      "building": "6301",
+      "street": "RIVERDALE AVE",
+      "boro": "Bronx",
+      "zip": "10471",
+      "lat": 40.912822326386,
+      "lon": -73.902504292365
+    },
+    "resolved": {
+      "lat": 40.9128571,
+      "lon": -73.906968,
+      "neighbourhood": null
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 375.10864732538965,
+    "reason": null,
+    "error": null,
+    "score": 116.24891352674611,
+    "reasons": [
+      "borough_unconfirmed"
+    ],
+    "resolvedAt": "2026-12-24T15:24:44.557Z",
+    "addressHash": "50196064|6301|riverdale avenue|bronx|10471",
+    "resolverVersion": 1
+  },
+  "50196067": {
+    "camis": "50196067",
+    "dohmh": {
+      "building": "324",
+      "street": "E 116TH ST",
+      "boro": "Manhattan",
+      "zip": "10029",
+      "lat": 40.796648147388,
+      "lon": -73.936968342723
+    },
+    "resolved": {
+      "lat": 40.796394,
+      "lon": -73.936744,
+      "neighbourhood": "East Harlem"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 33.98909003131055,
+    "reason": null,
+    "error": null,
+    "score": 129.6601090996869,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:46.574Z",
+    "addressHash": "50196067|324|east 116 street|manhattan|10029",
+    "resolverVersion": 1
+  },
+  "50196068": {
+    "camis": "50196068",
+    "dohmh": {
+      "building": "799",
+      "street": "MANHATTAN AVE",
+      "boro": "Brooklyn",
+      "zip": "11222",
+      "lat": 40.727751448222,
+      "lon": -73.953071175592
+    },
+    "resolved": {
+      "lat": 40.727736,
+      "lon": -73.953183,
+      "neighbourhood": "Greenpoint"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 9.578238601798319,
+    "reason": null,
+    "error": null,
+    "score": 129.904217613982,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:47.881Z",
+    "addressHash": "50196068|799|manhattan avenue|brooklyn|11222",
+    "resolverVersion": 1
+  },
+  "50196069": {
+    "camis": "50196069",
+    "dohmh": {
+      "building": "127",
+      "street": "E 7TH ST",
+      "boro": "Manhattan",
+      "zip": "10009",
+      "lat": 40.726351901157,
+      "lon": -73.984244341749
+    },
+    "resolved": {
+      "lat": 40.726367,
+      "lon": -73.984035,
+      "neighbourhood": "East Village"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 17.720382547613585,
+    "reason": null,
+    "error": null,
+    "score": 129.82279617452386,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:49.240Z",
+    "addressHash": "50196069|127|east 7 street|manhattan|10009",
+    "resolverVersion": 1
+  },
+  "50196071": {
+    "camis": "50196071",
+    "dohmh": {
+      "building": "3521",
+      "street": "THIRD AVE",
+      "boro": "Bronx",
+      "zip": "10456",
+      "lat": 40.831306610673,
+      "lon": -73.90572828824
+    },
+    "resolved": null,
+    "status": "unverified",
+    "matchType": null,
+    "resolvedVia": null,
+    "distanceFromDohmh": null,
+    "reason": "no_acceptable_match",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-24T15:24:50.523Z",
+    "addressHash": "50196071|3521|third avenue|bronx|10456",
+    "resolverVersion": 1
+  },
+  "50196072": {
+    "camis": "50196072",
+    "dohmh": {
+      "building": "3",
+      "street": "DOYERS ST",
+      "boro": "Manhattan",
+      "zip": "10013",
+      "lat": 40.714251283387,
+      "lon": -73.997857303563
+    },
+    "resolved": {
+      "lat": 40.714284,
+      "lon": -73.99795,
+      "neighbourhood": "Chinatown"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 8.618163951553312,
+    "reason": null,
+    "error": null,
+    "score": 129.91381836048447,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:51.845Z",
+    "addressHash": "50196072|3|doyers street|manhattan|10013",
+    "resolverVersion": 1
+  },
+  "50196078": {
+    "camis": "50196078",
+    "dohmh": {
+      "building": "332A",
+      "street": "E GUN HILL RD",
+      "boro": "Bronx",
+      "zip": "10467",
+      "lat": 40.878814163531,
+      "lon": -73.873245063337
+    },
+    "resolved": {
+      "lat": 40.878667,
+      "lon": -73.87332,
+      "neighbourhood": "Norwood"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 17.534768457007665,
+    "reason": null,
+    "error": null,
+    "score": 129.82465231542992,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:53.059Z",
+    "addressHash": "50196078|332|east gun hill road|bronx|10467",
+    "resolverVersion": 1
+  },
+  "50196079": {
+    "camis": "50196079",
+    "dohmh": {
+      "building": "40-06",
+      "street": "MAIN ST",
+      "boro": "Queens",
+      "zip": "11354",
+      "lat": 40.759353677137,
+      "lon": -73.830048700983
+    },
+    "resolved": {
+      "lat": 40.75932,
+      "lon": -73.830207,
+      "neighbourhood": "Flushing"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "no-hyphen",
+    "distanceFromDohmh": 13.848723059087007,
+    "reason": null,
+    "error": null,
+    "score": 129.86151276940913,
+    "reasons": [],
+    "resolvedAt": "2026-12-24T15:24:55.487Z",
+    "addressHash": "50196079|4006|main street|queens|11354",
+    "resolverVersion": 1
+  },
+  "50196083": {
+    "camis": "50196083",
+    "dohmh": {
+      "building": "119",
+      "street": "E 96TH ST",
+      "boro": "Manhattan",
+      "zip": "10128",
+      "lat": 40.786222521981,
+      "lon": -73.951773124469
+    },
+    "resolved": {
+      "lat": 40.786305,
+      "lon": -73.951584,
+      "neighbourhood": "East Harlem"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 18.375005351077572,
+    "reason": null,
+    "error": null,
+    "score": 119.81624994648922,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "resolvedAt": "2026-12-24T15:24:57.103Z",
+    "addressHash": "50196083|119|east 96 street|manhattan|10128",
+    "resolverVersion": 1
+  },
+  "50196084": {
+    "camis": "50196084",
+    "dohmh": {
+      "building": "416",
+      "street": "KENT AVE",
+      "boro": "Brooklyn",
+      "zip": "11249",
+      "lat": 40.710212175193,
+      "lon": -73.968532412368
+    },
+    "resolved": {
+      "lat": 40.710373,
+      "lon": -73.968673,
+      "neighbourhood": "Williamsburg"
+    },
+    "status": "verified",
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "distanceFromDohmh": 21.452646506075425,
+    "reason": null,
+    "error": null,
+    "score": 119.78547353493924,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "resolvedAt": "2026-12-24T15:24:58.401Z",
+    "addressHash": "50196084|416|kent avenue|brooklyn|11249",
     "resolverVersion": 1
   },
   "K79": {
