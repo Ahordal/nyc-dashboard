@@ -30416,10 +30416,10 @@
     "dohmh": {
       "building": "137",
       "street": "WYCKOFF AVENUE",
-      "boro": "Brooklyn",
+      "boro": "0",
       "zip": "11237",
-      "lat": 40.704061431406,
-      "lon": -73.918824451685
+      "lat": null,
+      "lon": null
     },
     "resolved": {
       "lat": 40.704013,
@@ -30429,13 +30429,15 @@
     "status": "verified",
     "matchType": "house+street",
     "resolvedVia": "hyphenated",
-    "distanceFromDohmh": 24.98674176208095,
+    "distanceFromDohmh": null,
     "reason": null,
     "error": null,
-    "score": 129.7501325823792,
-    "reasons": [],
-    "resolvedAt": "2026-11-13T15:55:28.129Z",
-    "addressHash": "40733080|137|wyckoff avenue|brooklyn|11237",
+    "score": 110,
+    "reasons": [
+      "borough_unconfirmed"
+    ],
+    "resolvedAt": "2026-12-25T15:27:57.018Z",
+    "addressHash": "40733080|137|wyckoff avenue|0|11237",
     "resolverVersion": 1
   },
   "40733334": {
@@ -413566,11 +413568,11 @@
     "camis": "50128279",
     "dohmh": {
       "building": "383",
-      "street": "WEST   31 STREET",
+      "street": "W 31ST",
       "boro": "Manhattan",
-      "zip": "10001",
-      "lat": 40.751173837979,
-      "lon": -73.996924927429
+      "zip": "",
+      "lat": 0,
+      "lon": 0
     },
     "resolved": null,
     "status": "unverified",
@@ -413578,8 +413580,11 @@
     "resolvedVia": null,
     "distanceFromDohmh": null,
     "reason": "no_acceptable_match",
-    "resolvedAt": "2026-08-18T09:00:19.976Z",
-    "addressHash": "50128279|383|west 31 street|manhattan|10001",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-25T15:27:58.365Z",
+    "addressHash": "50128279|383|west 31|manhattan|",
     "resolverVersion": 1
   },
   "50128282": {
@@ -451014,7 +451019,7 @@
       "building": "270-05",
       "street": "76 AVENUE",
       "boro": "Queens",
-      "zip": "11004",
+      "zip": "11005",
       "lat": 40.753338177941,
       "lon": -73.706793265343
     },
@@ -451024,8 +451029,11 @@
     "resolvedVia": null,
     "distanceFromDohmh": null,
     "reason": "no_acceptable_match",
-    "resolvedAt": "2026-08-18T09:48:24.855Z",
-    "addressHash": "50136467|27005|76 avenue|queens|11004",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-25T15:28:00.812Z",
+    "addressHash": "50136467|27005|76 avenue|queens|11005",
     "resolverVersion": 1
   },
   "50136477": {
@@ -558023,24 +558031,23 @@
     "camis": "50161184",
     "dohmh": {
       "building": "176-67",
-      "street": "UNION TURNPIKE",
+      "street": "UNION TPKE",
       "boro": "Queens",
       "zip": "11366",
       "lat": 40.725886004466,
       "lon": -73.791360561071
     },
-    "resolved": {
-      "lat": 40.726114,
-      "lon": -73.791145,
-      "neighbourhood": "Fresh Meadows"
-    },
-    "status": "verified",
-    "matchType": "house+street",
-    "resolvedVia": "hyphenated",
-    "distanceFromDohmh": 31.18786743871382,
-    "reason": null,
-    "resolvedAt": "2026-08-19T10:15:53.099Z",
-    "addressHash": "50161184|17667|union turnpike|queens|11366",
+    "resolved": null,
+    "status": "unverified",
+    "matchType": null,
+    "resolvedVia": null,
+    "distanceFromDohmh": null,
+    "reason": "no_acceptable_match",
+    "error": null,
+    "score": null,
+    "reasons": null,
+    "resolvedAt": "2026-12-25T15:28:03.311Z",
+    "addressHash": "50161184|17667|union tpke|queens|11366",
     "resolverVersion": 1
   },
   "50161186": {
