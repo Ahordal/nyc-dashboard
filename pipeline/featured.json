@@ -4609,6 +4609,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "cards": [
+        {
+          "camis": "50116358",
+          "name": "CHOPT",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Soups/Salads/Sandwiches",
+          "grade": "A",
+          "score": 4,
+          "inspectionDate": "2026-02-17T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50096221",
+          "name": "GRAND PANDA",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-10-19T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50041253",
+          "name": "P & Y COFFEE SHOP",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 7,
+          "inspectionDate": "2026-08-21T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50134247",
+          "name": "BIG WONG CHINESE KITCHEN",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-05-19T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50151234",
+          "name": "RISPOLI BAKERY",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 7,
+          "inspectionDate": "2026-12-15T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
