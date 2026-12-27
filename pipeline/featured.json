@@ -4669,6 +4669,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "cards": [
+        {
+          "camis": "50125738",
+          "name": "IL TINELLO",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-09-15T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50132129",
+          "name": "BROOKLYN BARISTA COFFEE",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 5,
+          "inspectionDate": "2026-02-25T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50109382",
+          "name": "BLOOMY 7",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Korean",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-07-01T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50110281",
+          "name": "DUNKIN - BASKIN ROBBINS",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Donuts",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-08-07T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "41704670",
+          "name": "AMICI PIZZERIA",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-07-14T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
