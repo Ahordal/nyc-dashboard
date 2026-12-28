@@ -4729,6 +4729,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "cards": [
+        {
+          "camis": "50103282",
+          "name": "THE WESTIN HOTEL",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-06-30T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50105343",
+          "name": "PROSPECT PIZZA",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Pizza",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-12-10T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50091430",
+          "name": "LUCKY 88 STORE INC.",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Coffee/Tea",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-02-10T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50160088",
+          "name": "PINK BITES PASTRY AND COFFEE SHOP",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Bakery Products/Desserts",
+          "grade": "A",
+          "score": 10,
+          "inspectionDate": "2026-05-07T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40383737",
+          "name": "CANLON'S RESTAURANT",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-03-07T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
