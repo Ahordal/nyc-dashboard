@@ -4789,6 +4789,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "cards": [
+        {
+          "camis": "50142839",
+          "name": "XING DRAGON",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "Chinese",
+          "grade": "A",
+          "score": 8,
+          "inspectionDate": "2026-06-22T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50126843",
+          "name": "KRAZY CHICKEN AND WINGS",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-02-26T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50013399",
+          "name": "JULIA'S",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "New American",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-12-09T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50148755",
+          "name": "WEY'S WAY JUICE BAR",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Juice, Smoothies, Fruit Salads",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-09-25T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50128401",
+          "name": "FRANCESCO'S",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Italian",
+          "grade": "A",
+          "score": 7,
+          "inspectionDate": "2026-05-07T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
