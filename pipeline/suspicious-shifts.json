@@ -8932,5 +8932,60 @@
     "flagReasons": [
       "distance_shift"
     ]
+  },
+  {
+    "camis": "50196198",
+    "dba": "LASWEETS NY",
+    "address": "219 W 125TH ST, Manhattan 10027",
+    "dohmhLat": 40.809299213066,
+    "dohmhLon": -73.949086771674,
+    "resolvedLat": 40.822278,
+    "resolvedLon": -73.940179,
+    "distanceMeters": 1626.2508081574395,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 110,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
+  },
+  {
+    "camis": "50196213",
+    "dba": "HDR HOLDINGS NEW YORK LLC",
+    "address": "70-11 PARSONS BLVD, Queens 11365",
+    "dohmhLat": 40.731746864666,
+    "dohmhLon": -73.810797517348,
+    "resolvedLat": 40.7161153,
+    "resolvedLon": -73.8078907,
+    "distanceMeters": 1755.3269071904178,
+    "matchType": "house+street",
+    "resolvedVia": "no-hyphen",
+    "score": 110,
+    "reasons": [
+      "zip_unconfirmed"
+    ],
+    "flagReasons": [
+      "distance_shift"
+    ]
+  },
+  {
+    "camis": "50196217",
+    "dba": "AL SHAM FOOD CORP.",
+    "address": "25-94 STEINWAY ST, Queens 11103",
+    "dohmhLat": 40.767509927298,
+    "dohmhLon": -73.91205724699,
+    "resolvedLat": 40.765769,
+    "resolvedLon": -73.913692,
+    "distanceMeters": 237.5456040374421,
+    "matchType": "house+street",
+    "resolvedVia": "hyphenated",
+    "score": 127.62454395962558,
+    "reasons": [],
+    "flagReasons": [
+      "distance_shift"
+    ]
   }
 ]

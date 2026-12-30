@@ -4849,6 +4849,66 @@
           "posts": []
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "cards": [
+        {
+          "camis": "50071057",
+          "name": "THE RAGTRADER / BO PEEP",
+          "boro": "Manhattan",
+          "neighbourhood": null,
+          "cuisine": "American",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-10-29T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "40356731",
+          "name": "TASTE THE TROPICS ICE CREAM",
+          "boro": "Brooklyn",
+          "neighbourhood": null,
+          "cuisine": "Frozen Desserts",
+          "grade": "A",
+          "score": 5,
+          "inspectionDate": "2026-06-25T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50165395",
+          "name": "MALU BAKERY",
+          "boro": "Queens",
+          "neighbourhood": null,
+          "cuisine": "Middle Eastern",
+          "grade": "A",
+          "score": 13,
+          "inspectionDate": "2026-08-10T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50071685",
+          "name": "ZARO",
+          "boro": "Bronx",
+          "neighbourhood": null,
+          "cuisine": "Bakery Products/Desserts",
+          "grade": "A",
+          "score": 3,
+          "inspectionDate": "2026-03-06T00:00:00.000",
+          "posts": []
+        },
+        {
+          "camis": "50042450",
+          "name": "EGGER'S ICE CREAM PARLOR",
+          "boro": "Staten Island",
+          "neighbourhood": null,
+          "cuisine": "Frozen Desserts",
+          "grade": "A",
+          "score": 12,
+          "inspectionDate": "2026-09-30T00:00:00.000",
+          "posts": []
+        }
+      ]
     }
   ]
 }
