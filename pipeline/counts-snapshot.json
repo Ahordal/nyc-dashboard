@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T15:59:06.363Z",
-  "restaurantCount": 30814,
-  "inspectionCount": 82911,
-  "restaurantDelta": 24,
-  "inspectionDelta": 31
+  "generatedAt": "2027-01-01T16:21:50.012Z",
+  "restaurantCount": 30813,
+  "inspectionCount": 82966,
+  "restaurantDelta": -1,
+  "inspectionDelta": 55
 }
